@@ -1,0 +1,5 @@
+* [Home](https://github.com/The3Null4Player613310/Edmund/wiki/Home)
+* [Setup](https://github.com/The3Null4Player613310/Edmund/wiki/Setup)
+* [Usage](https://github.com/The3Null4Player613310/Edmund/wiki/Usage)
+* [F.A.Q.](https://github.com/The3Null4Player613310/Edmund/wiki/F.A.Q.)
+* [Troubleshooting](https://github.com/The3Null4Player613310/Edmund/wiki/Troubleshooting)
