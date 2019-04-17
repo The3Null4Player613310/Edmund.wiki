@@ -1,7 +1,7 @@
  1. [Setup](https://github.com/The3Null4Player613310/Edmund/wiki/Setup)
     1. [Installation](https://github.com/The3Null4Player613310/Edmund/wiki/Setup)
     2. [Configuration](https://github.com/The3Null4Player613310/Edmund/wiki/Setup)
-    3. [Syncing] (https://github.com/The3Null4Player613310/Edmund/wiki/Setup)
+    3. [Syncing](https://github.com/The3Null4Player613310/Edmund/wiki/Setup)
  2. [Usage](https://github.com/The3Null4Player613310/Edmund/wiki/Usage)
     1. [Client](https://github.com/The3Null4Player613310/Edmund/wiki/Usage)
     2. [Server](https://github.com/The3Null4Player613310/Edmund/wiki/Usage)
