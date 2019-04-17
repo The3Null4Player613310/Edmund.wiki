@@ -1,4 +1,3 @@
-# Edmund
 1. [Setup](#setup)
     1. [Installation](#setup-installation)
     2. [Configuration](#setup-configuration)
