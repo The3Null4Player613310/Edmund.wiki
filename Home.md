@@ -1,12 +1,12 @@
-1. Setup
+1. [Setup](https://github.com/The3Null4Player613310/Edmund/wiki/Setup)
     1. Installation
     2. Configuration
     3. Syncing 
-2. Usage
+2. [Usage](https://github.com/The3Null4Player613310/Edmund/wiki/Usage)
     1. Client
         1. CLI
         2. GUI
     2. Server
     3. Mobile
-3. F.A.Q.
-4. Troubleshooting
+3. [F.A.Q.](https://github.com/The3Null4Player613310/Edmund/wiki/F.A.Q.)
+4. [Troubleshooting](https://github.com/The3Null4Player613310/Edmund/wiki/Troubleshooting)
