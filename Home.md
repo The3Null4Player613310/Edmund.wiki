@@ -4,6 +4,8 @@
     3. Syncing 
 2. Usage
     1. Client
+        1. CLI
+        2. GUI
     2. Server
     3. Mobile
 3. F.A.Q.
