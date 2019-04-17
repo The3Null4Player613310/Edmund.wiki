@@ -8,13 +8,3 @@
     3. [Mobile](https://github.com/The3Null4Player613310/Edmund/wiki/Usage#usage-mobile)
  3. [F.A.Q.](https://github.com/The3Null4Player613310/Edmund/wiki/F.A.Q)
  4. [Troubleshooting](https://github.com/The3Null4Player613310/Edmund/wiki/Troubleshooting)
-## <a name=setup>Setup</a>
-### <a name=setup-installation>Installation</a>
-### <a name=setup-configuration>Configuration</a>
-### <a name=setup-syncing>Syncing</a>
-## <a name=usage>Usage</a>
-### <a name=usage-client>Client</a>
-### <a name=usage-server>Server</a>
-### <a name=usage-mobile>Mobile</a>
-## <a name=faq>F.A.Q.</a>
-## <a name=troubleshooting>Troubleshooting</a>
